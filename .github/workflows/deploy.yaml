@@ -10,11 +10,11 @@ jobs:
     outputs:
       changed_context: ${{ steps.set-context.outputs.context }}
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
 
       - name: Detect changed services
         id: filter
-        uses: dorny/paths-filter@v3
+        uses: dorny/paths-filter@v4
         with:
           filters: |
             frontend:
